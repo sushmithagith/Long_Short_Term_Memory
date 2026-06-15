@@ -1,0 +1,41 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------- Virtual environments ----------
+venv/
+env/
+.venv/
+ENV/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Streamlit ----------
+.streamlit/secrets.toml
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+
+# ---------- Logs ----------
+*.log
+
+# ---------- Kaggle credentials (NEVER commit) ----------
+kaggle.json
+
+# ---------- Large generated files (optional - keep artifacts for deployment) ----------
+# Uncomment below if you do NOT want to commit trained model artifacts to git
+# artifacts/*.pth
+# artifacts/*.pkl
